@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#343a41"/><stop offset="1" stop-color="#16191d"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8d959e"/><stop offset="0.5" stop-color="#5e666f"/><stop offset="1" stop-color="#3a4047"/>
+    </linearGradient>
+    <radialGradient id="vig2" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg2)"/>
+  <path d="M40 190 A120 120 0 0 1 280 190" fill="none" stroke="url(#steel)" stroke-width="26"/>
+  <path d="M40 190 A120 120 0 0 1 280 190" fill="none" stroke="#2a2e33" stroke-width="12"/>
+  <path d="M52 190 A108 108 0 0 1 268 190" fill="none" stroke="#6b4a33" stroke-width="9" opacity="0.9"/>
+  <path d="M150 84 A108 108 0 0 1 268 190" fill="none" stroke="#8a5c3d" stroke-width="4"/>
+  <rect x="196" y="96" width="44" height="10" rx="3" fill="#c2410c" opacity="0.85" transform="rotate(38 196 96)"/>
+  <g stroke="#cbd5e1" stroke-width="2" opacity="0.85">
+    <line x1="236" y1="120" x2="272" y2="104"/>
+    <line x1="236" y1="120" x2="236" y2="132"/>
+  </g>
+  <text x="238" y="98" font-family="monospace" font-size="13" fill="#f1f5f9">3.1 mm</text>
+  <rect width="320" height="240" fill="url(#vig2)"/>
+  <text x="14" y="228" font-family="monospace" font-size="11" fill="#9aa3ad">LF STEER LINING · BELOW 6 mm MIN</text>
+  <text x="248" y="20" font-family="monospace" font-size="10" fill="#7d858f">LTEK</text>
+</svg>

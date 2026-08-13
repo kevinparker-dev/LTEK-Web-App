@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#30353b"/><stop offset="1" stop-color="#14171a"/>
+    </linearGradient>
+    <radialGradient id="vig5" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg5)"/>
+  <rect x="58" y="70" width="204" height="100" rx="50" fill="#272c33" stroke="#4b525a" stroke-width="4"/>
+  <circle cx="112" cy="120" r="30" fill="#1b1f24" stroke="#5b636c" stroke-width="3"/>
+  <rect x="150" y="52" width="34" height="44" rx="6" fill="#4b5563" stroke="#707986" stroke-width="2"/>
+  <g fill="#e8edf2">
+    <circle cx="150" cy="118" r="16" opacity="0.92"/>
+    <circle cx="168" cy="130" r="12" opacity="0.85"/>
+    <circle cx="136" cy="134" r="10" opacity="0.8"/>
+    <circle cx="162" cy="106" r="9" opacity="0.75"/>
+    <circle cx="180" cy="118" r="7" opacity="0.6"/>
+    <circle cx="128" cy="112" r="6" opacity="0.55"/>
+  </g>
+  <g fill="#cbd5e1" opacity="0.5">
+    <circle cx="196" cy="132" r="5"/><circle cx="204" cy="120" r="3"/><circle cx="120" cy="146" r="4"/>
+  </g>
+  <rect width="320" height="240" fill="url(#vig5)"/>
+  <text x="14" y="228" font-family="monospace" font-size="11" fill="#9aa3ad">DEF DOSER · CRYSTALLIZATION AT INJECTOR</text>
+  <text x="248" y="24" font-family="monospace" font-size="10" fill="#7d858f">LTEK</text>
+</svg>

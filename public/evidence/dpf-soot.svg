@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2f36"/><stop offset="1" stop-color="#14171c"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="50%" cy="45%" r="70%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.55"/>
+    </radialGradient>
+    <pattern id="cells" width="16" height="14" patternUnits="userSpaceOnUse">
+      <polygon points="8,0 16,4 16,10 8,14 0,10 0,4" fill="#1b1d20" stroke="#3d4249" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg)"/>
+  <circle cx="160" cy="118" r="86" fill="#22262b" stroke="#4a5058" stroke-width="6"/>
+  <circle cx="160" cy="118" r="74" fill="url(#cells)"/>
+  <circle cx="160" cy="118" r="74" fill="#0b0c0e" opacity="0.62"/>
+  <path d="M108 74 q40 26 24 66 q-14 34 -52 26" fill="#000" opacity="0.5"/>
+  <ellipse cx="132" cy="108" rx="30" ry="26" fill="#08090a" opacity="0.75"/>
+  <circle cx="160" cy="118" r="86" fill="none" stroke="#6b737d" stroke-width="2" opacity="0.6"/>
+  <rect width="320" height="240" fill="url(#vig)"/>
+  <text x="14" y="228" font-family="monospace" font-size="11" fill="#9aa3ad">DPF INLET FACE · SOOT LOADED</text>
+  <text x="248" y="20" font-family="monospace" font-size="10" fill="#7d858f">LTEK</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2f343b"/><stop offset="1" stop-color="#14171b"/>
+    </linearGradient>
+    <radialGradient id="vig7" cx="50%" cy="50%" r="72%">
+      <stop offset="55%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity="0.5"/>
+    </radialGradient>
+  </defs>
+  <rect width="320" height="240" fill="url(#bg7)"/>
+  <rect x="88" y="76" width="144" height="92" rx="10" fill="#1f242a" stroke="#4d545d" stroke-width="3"/>
+  <g fill="#0d1013" stroke="#5a626b" stroke-width="2">
+    <rect x="106" y="94" width="24" height="24" rx="3"/>
+    <rect x="146" y="94" width="24" height="24" rx="3"/>
+    <rect x="186" y="94" width="24" height="24" rx="3"/>
+    <rect x="106" y="128" width="24" height="24" rx="3"/>
+    <rect x="146" y="128" width="24" height="24" rx="3"/>
+    <rect x="186" y="128" width="24" height="24" rx="3"/>
+  </g>
+  <g fill="#22c55e" opacity="0.55">
+    <circle cx="118" cy="106" r="13"/><circle cx="158" cy="106" r="11"/><circle cx="130" cy="140" r="10"/>
+  </g>
+  <g fill="#84cc16" opacity="0.4">
+    <circle cx="150" cy="142" r="8"/><circle cx="196" cy="108" r="7"/>
+  </g>
+  <path d="M88 168 q-30 26 -60 30 M232 168 q30 26 62 28" stroke="#0f172a" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <rect width="320" height="240" fill="url(#vig7)"/>
+  <text x="14" y="228" font-family="monospace" font-size="11" fill="#9aa3ad">CHASSIS GROUND · GREEN CORROSION</text>
+  <text x="248" y="24" font-family="monospace" font-size="10" fill="#7d858f">LTEK</text>
+</svg>
